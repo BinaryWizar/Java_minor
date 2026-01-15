@@ -48,7 +48,7 @@ Each minor project is maintained in its **own folder** with a dedicated README e
 
 ## How to Run Projects
 
-1. Import the required project into **Eclipse / IntelliJ**
+1. Import the required project into **Eclipse / IntelliJ / VS Code**
 2. Configure **Apache Tomcat**
 3. Set up database (if JDBC is used)
 4. Update DB credentials in code
@@ -74,3 +74,4 @@ Java Web Development (Servlets, JSP, REST APIs)
 ## Disclaimer
 
 This repository is intended for **learning, academic reference, and demonstration purposes**.
+
